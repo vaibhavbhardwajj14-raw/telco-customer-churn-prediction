@@ -81,6 +81,22 @@ Important features included:
 - TotalCharges
 - OnlineSecurity
 
+## SHAP Summary Plot
+
+![SHAP Summary](shap_summary.png)
+
+## SHAP Feature Importance
+
+![SHAP Importance](shap_importance.png)
+
+## ROC Curve
+
+![ROC Curve](roc_curve.png)
+
+## Random Forest Feature Importance
+
+![Feature Importance](feature_importance.png)
+
 ## Model Optimization
 Hyperparameter tuning identified the following parameters:
 
